@@ -1,0 +1,11 @@
+﻿ID,GENDER,STUDY _HOURS,ATTENDANCE,MARKS,RESULT
+1,MALE,3,85,NaN,Pass
+2,M ,2,90,NaN,Fail
+3,female,1,110,90,Pass
+4,male,5,78,100,Fail
+5,male,4,95,85,Pass
+6,female,15,90,70,Pass
+7,MALE,18,88,55,Pass
+8,FEMALE,NaN,83,1,Pass
+9,male,3,80,90,Pass
+10,female,2,77,95,Pass
